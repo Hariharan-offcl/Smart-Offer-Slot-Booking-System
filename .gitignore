@@ -1,0 +1,65 @@
+# =========================================================================
+# IDE & System Files
+# =========================================================================
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.log
+
+# =========================================================================
+# .NET Backend Build Artifacts
+# =========================================================================
+**/bin/
+**/obj/
+backend/.vs/
+backend/SmartBooking.WebAPI/bin/
+backend/SmartBooking.WebAPI/obj/
+backend/SmartBooking.Infrastructure/bin/
+backend/SmartBooking.Infrastructure/obj/
+backend/SmartBooking.Application/bin/
+backend/SmartBooking.Application/obj/
+backend/SmartBooking.Domain/bin/
+backend/SmartBooking.Domain/obj/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userprefs
+*.ndoc
+*.dbmdl
+*.jfm
+
+# =========================================================================
+# Node & Frontend Build Artifacts
+# =========================================================================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.svelte-kit/
+frontend/.next/
+frontend/out/
+
+# Local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================================================================
+# System Generated Task Logs / Temporary Files
+# =========================================================================
+.gemini/
+.antigravitycli/
+scratch/
+task.md.metadata.json
+implementation_plan.md.metadata.json
+analysis_results.md.metadata.json
+walkthrough.md.metadata.json
